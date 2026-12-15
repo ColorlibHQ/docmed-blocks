@@ -2,9 +2,9 @@
 
 Contributors: colorlib
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.1.0
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: blog, full-site-editing, block-patterns, block-styles, template-editing, wide-blocks, accessibility-ready, translation-ready, custom-colors, custom-menu, custom-logo, featured-images, threaded-comments, one-column, two-columns, right-sidebar, rtl-language-support, sticky-post, theme-options
@@ -40,6 +40,22 @@ install it and loads nothing if you do not.
 1. In WordPress, go to Appearance → Themes → Add New Theme → Upload Theme.
 2. Choose docmed.zip and click Install Now, then Activate.
 3. Appearance → Editor is where the header, footer, colours and templates live.
+
+== Guided starter sites ==
+
+Choose Appearance > Starter Sites. Pick a full website or one page, edit
+the title, logo, main action and cards, then preview your pages. An optional
+external action URL replaces the main button destination.
+
+Available designs (6): Family practice, Dental studio, Optometry, Physiotherapy, Dermatology, Children’s clinic.
+
+Applying a starter publishes new pages and changes site-wide styles, template
+parts and navigation. Review on a staging site first. Your old pages remain.
+Use Finish your website to open the pages or the Site Editor. Undo is available
+for the last setup until you edit its content or design. New content moves
+to Trash or drafts. An update alone does not apply a starter.
+
+Each design selects one specialty for the appointment form. Check the provider details before launch. An appointment request needs confirmation. Keep sensitive information out of email forms.
 
 == Frequently Asked Questions ==
 
@@ -188,6 +204,9 @@ widened by continuing their plain backdrop; the rest are crops.
   https://www.pexels.com/photo/doctor-examining-patient-s-mole-7446661/
 
 == Changelog ==
+
+= 1.1.0 =
+* Add 6 guided starter designs, full and one-page imports, personalized previews, native navigation, page editing links and guarded Undo.
 
 
 = 1.0.2 =

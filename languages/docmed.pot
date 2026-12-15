@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Docmed 1.0.0\n"
-"Report-Msgid-Bugs-To: https://colorlib.com/\n"
+"Project-Id-Version: Docmed 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/docmed\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: Colorlib\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-25T12:14:33+00:00\n"
+"POT-Creation-Date: 2026-12-15T11:00:48+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: docmed\n"
@@ -190,6 +190,7 @@ msgid "Eye care"
 msgstr ""
 
 #: inc/appointment.php:178
+#: inc/starter-content.php:84
 msgid "Physiotherapy"
 msgstr ""
 
@@ -202,6 +203,7 @@ msgid "Diagnostics and lab"
 msgstr ""
 
 #: inc/appointment.php:181
+#: inc/starter-content.php:109
 msgid "Dermatology"
 msgstr ""
 
@@ -332,6 +334,7 @@ msgid "Confirm"
 msgstr ""
 
 #: inc/front-page-setup.php:33
+#: inc/starter-screen.php:215
 msgid "Home"
 msgstr ""
 
@@ -370,6 +373,647 @@ msgstr ""
 
 #: inc/scheme.php:97
 msgid "Switch to light mode"
+msgstr ""
+
+#: inc/starter-content.php:9
+msgid "Family practice"
+msgstr ""
+
+#: inc/starter-content.php:10
+msgid "A familiar place for everyday care"
+msgstr ""
+
+#: inc/starter-content.php:11
+msgid "Plan a checkup, meet the practice or arrange a routine follow-up with our reception team."
+msgstr ""
+
+#: inc/starter-content.php:12
+msgid "Request a visit"
+msgstr ""
+
+#: inc/starter-content.php:13
+msgid "Before your first visit"
+msgstr ""
+
+#: inc/starter-content.php:14
+msgid "Bring your current medication list, identification and any referral documents. Reception can explain the registration process by phone."
+msgstr ""
+
+#: inc/starter-content.php:19
+msgid "New patient visit"
+msgstr ""
+
+#: inc/starter-content.php:19
+msgid "Registration and an introductory appointment"
+msgstr ""
+
+#: inc/starter-content.php:20
+msgid "Routine checkup"
+msgstr ""
+
+#: inc/starter-content.php:20
+msgid "Book ahead with reception"
+msgstr ""
+
+#: inc/starter-content.php:21
+msgid "Follow-up"
+msgstr ""
+
+#: inc/starter-content.php:21
+msgid "Arrange a return visit"
+msgstr ""
+
+#: inc/starter-content.php:24
+msgid "A smiling doctor with a stethoscope"
+msgstr ""
+
+#: inc/starter-content.php:25
+#: inc/starter-content.php:128
+#: inc/starter-content.php:151
+msgid "A mother and her young son in a consultation with an older doctor, who is writing notes at his desk"
+msgstr ""
+
+#: inc/starter-content.php:26
+msgid "A smiling young doctor in a white coat over maroon scrubs, a stethoscope round his neck"
+msgstr ""
+
+#: inc/starter-content.php:27
+#: inc/starter-content.php:78
+#: inc/starter-content.php:101
+msgid "A doctor in a white coat on the phone at her desk, typing on a laptop"
+msgstr ""
+
+#: inc/starter-content.php:28
+#: inc/starter-content.php:51
+#: inc/starter-content.php:76
+#: inc/starter-content.php:102
+#: inc/starter-content.php:126
+#: inc/starter-content.php:152
+msgid "Two doctors in white coats looking at a scan together on a tablet"
+msgstr ""
+
+#: inc/starter-content.php:29
+#: inc/starter-content.php:53
+#: inc/starter-content.php:77
+#: inc/starter-content.php:153
+msgid "A doctor in a white coat taking a woman's blood pressure at his desk"
+msgstr ""
+
+#: inc/starter-content.php:34
+msgid "Dental studio"
+msgstr ""
+
+#: inc/starter-content.php:35
+msgid "Make time for your smile"
+msgstr ""
+
+#: inc/starter-content.php:36
+msgid "A neighborhood practice for routine dental visits, hygiene appointments and conversations about treatment options."
+msgstr ""
+
+#: inc/starter-content.php:37
+msgid "Request a dental visit"
+msgstr ""
+
+#: inc/starter-content.php:38
+msgid "Getting comfortable"
+msgstr ""
+
+#: inc/starter-content.php:39
+msgid "Let reception know about any access needs before your visit. Your first appointment includes time to ask questions about costs and scheduling."
+msgstr ""
+
+#: inc/starter-content.php:44
+msgid "Dental exam"
+msgstr ""
+
+#: inc/starter-content.php:44
+msgid "New and returning patients"
+msgstr ""
+
+#: inc/starter-content.php:45
+msgid "Hygiene visit"
+msgstr ""
+
+#: inc/starter-content.php:45
+msgid "Routine cleaning appointments"
+msgstr ""
+
+#: inc/starter-content.php:46
+msgid "Consultation"
+msgstr ""
+
+#: inc/starter-content.php:46
+msgid "Discuss treatment options"
+msgstr ""
+
+#: inc/starter-content.php:49
+msgid "A dentist in green scrubs and a mask examining a young man's teeth in the dental chair"
+msgstr ""
+
+#: inc/starter-content.php:50
+msgid "A smiling doctor in a patterned headscarf and dark green scrubs, a stethoscope round her neck"
+msgstr ""
+
+#: inc/starter-content.php:52
+#: inc/starter-content.php:103
+#: inc/starter-content.php:127
+msgid "An older doctor listening to a young boy's chest with a stethoscope while his mother looks on"
+msgstr ""
+
+#: inc/starter-content.php:54
+#: inc/starter-content.php:79
+#: inc/starter-content.php:104
+#: inc/starter-content.php:129
+#: inc/starter-content.php:154
+msgid "A conversation in a medical practice"
+msgstr ""
+
+#: inc/starter-content.php:59
+msgid "Optometry"
+msgstr ""
+
+#: inc/starter-content.php:60
+msgid "A clearer plan for your next eye exam"
+msgstr ""
+
+#: inc/starter-content.php:61
+msgid "Arrange an eye exam, a lens fitting or a visit to compare frames with our practice team."
+msgstr ""
+
+#: inc/starter-content.php:62
+msgid "Find an appointment"
+msgstr ""
+
+#: inc/starter-content.php:63
+msgid "What to bring"
+msgstr ""
+
+#: inc/starter-content.php:64
+msgid "Bring your current glasses and any lens packaging you have. Reception can help you choose the appropriate appointment length."
+msgstr ""
+
+#: inc/starter-content.php:69
+msgid "Eye exam"
+msgstr ""
+
+#: inc/starter-content.php:69
+msgid "Routine sight appointments"
+msgstr ""
+
+#: inc/starter-content.php:70
+msgid "Lens fitting"
+msgstr ""
+
+#: inc/starter-content.php:70
+msgid "Time with an optometry professional"
+msgstr ""
+
+#: inc/starter-content.php:71
+msgid "Frame selection"
+msgstr ""
+
+#: inc/starter-content.php:71
+msgid "Compare styles and fit"
+msgstr ""
+
+#: inc/starter-content.php:74
+msgid "An optometrist taking a young man's eye examination at a slit lamp in a bright consulting room"
+msgstr ""
+
+#: inc/starter-content.php:75
+msgid "A doctor with a dark fringe in black scrubs, a stethoscope round her neck"
+msgstr ""
+
+#: inc/starter-content.php:85
+msgid "Make movement part of your week"
+msgstr ""
+
+#: inc/starter-content.php:86
+msgid "Schedule an assessment and plan your return visits around work, sport and family life."
+msgstr ""
+
+#: inc/starter-content.php:87
+msgid "Request an assessment"
+msgstr ""
+
+#: inc/starter-content.php:88
+msgid "Your first session"
+msgstr ""
+
+#: inc/starter-content.php:89
+msgid "Wear clothing that allows comfortable movement. Bring your referral if you have one and allow time for a conversation about your goals."
+msgstr ""
+
+#: inc/starter-content.php:94
+msgid "Initial assessment"
+msgstr ""
+
+#: inc/starter-content.php:94
+msgid "Discuss your goals in person"
+msgstr ""
+
+#: inc/starter-content.php:95
+#: inc/starter-content.php:146
+msgid "Return visit"
+msgstr ""
+
+#: inc/starter-content.php:95
+msgid "Meet your physiotherapist again"
+msgstr ""
+
+#: inc/starter-content.php:96
+msgid "Movement session"
+msgstr ""
+
+#: inc/starter-content.php:96
+msgid "Book a guided appointment"
+msgstr ""
+
+#: inc/starter-content.php:99
+msgid "A physiotherapist in blue scrubs guiding a patient through a hamstring stretch on a treatment table"
+msgstr ""
+
+#: inc/starter-content.php:100
+msgid "A young doctor in a white coat holding up a chest X-ray to the light"
+msgstr ""
+
+#: inc/starter-content.php:110
+msgid "Time to talk about your skin"
+msgstr ""
+
+#: inc/starter-content.php:111
+msgid "Meet the practice and request a private consultation. Medical questions are discussed at your appointment."
+msgstr ""
+
+#: inc/starter-content.php:112
+msgid "Request a consultation"
+msgstr ""
+
+#: inc/starter-content.php:113
+msgid "At reception"
+msgstr ""
+
+#: inc/starter-content.php:114
+msgid "Bring relevant records to your visit instead of sending them online. Ask reception about referral requirements before you travel."
+msgstr ""
+
+#: inc/starter-content.php:119
+msgid "First consultation"
+msgstr ""
+
+#: inc/starter-content.php:119
+msgid "New patient appointments"
+msgstr ""
+
+#: inc/starter-content.php:120
+msgid "Review visit"
+msgstr ""
+
+#: inc/starter-content.php:120
+msgid "Follow up with the practice"
+msgstr ""
+
+#: inc/starter-content.php:121
+msgid "Routine skin check"
+msgstr ""
+
+#: inc/starter-content.php:121
+msgid "Choose a preferred date"
+msgstr ""
+
+#: inc/starter-content.php:124
+msgid "A dermatologist checking a mole on a patient's back with a tablet and a dermatoscope"
+msgstr ""
+
+#: inc/starter-content.php:125
+msgid "A doctor with long dark hair in navy scrubs, looking straight at the camera"
+msgstr ""
+
+#: inc/starter-content.php:134
+msgid "Children’s clinic"
+msgstr ""
+
+#: inc/starter-content.php:135
+msgid "Room for little questions"
+msgstr ""
+
+#: inc/starter-content.php:136
+msgid "A child-friendly practice with time for parents, siblings and the small things that make visits easier."
+msgstr ""
+
+#: inc/starter-content.php:137
+msgid "Plan a family visit"
+msgstr ""
+
+#: inc/starter-content.php:138
+msgid "Arriving with your child"
+msgstr ""
+
+#: inc/starter-content.php:139
+msgid "Bring your child’s records and a favorite book for the waiting room. Call ahead if you need step-free access or a quieter arrival."
+msgstr ""
+
+#: inc/starter-content.php:144
+msgid "Meet the team"
+msgstr ""
+
+#: inc/starter-content.php:144
+msgid "First visit with a parent or guardian"
+msgstr ""
+
+#: inc/starter-content.php:145
+msgid "Routine visit"
+msgstr ""
+
+#: inc/starter-content.php:145
+msgid "Prearranged checkup"
+msgstr ""
+
+#: inc/starter-content.php:146
+msgid "Book a follow-up appointment"
+msgstr ""
+
+#: inc/starter-content.php:149
+msgid "A young boy in a white coat listening to a teddy bear's heart with a stethoscope"
+msgstr ""
+
+#: inc/starter-content.php:150
+msgid "A bearded young man in royal blue scrubs with a stethoscope, arms folded"
+msgstr ""
+
+#: inc/starter-content.php:162
+msgid "Services"
+msgstr ""
+
+#: inc/starter-content.php:163
+msgid "First visit"
+msgstr ""
+
+#: inc/starter-content.php:164
+msgid "Appointments"
+msgstr ""
+
+#: inc/starter-content.php:165
+msgid "Visit"
+msgstr ""
+
+#: inc/starter-content.php:166
+msgid "Request a time for a routine visit. Please leave private medical details out of this form. Our reception team will confirm your appointment."
+msgstr ""
+
+#: inc/starter-core.php:25
+#: inc/starter-core.php:26
+#: inc/starter-screen.php:22
+#: inc/starter-screen.php:116
+msgid "Starter Sites"
+msgstr ""
+
+#: inc/starter-core.php:233
+msgctxt "Title of the posts page created on activation"
+msgid "Blog"
+msgstr ""
+
+#: inc/starter-core.php:261
+#: inc/starter-core.php:272
+#: inc/starter-core.php:301
+msgid "The starter styles could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:441
+msgid "A template part could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:473
+msgid "A required starter section is missing or contains a circular reference."
+msgstr ""
+
+#: inc/starter-core.php:477
+msgid "A required starter section is empty."
+msgstr ""
+
+#: inc/starter-core.php:499
+msgid "A required starter plugin is not active."
+msgstr ""
+
+#: inc/starter-core.php:503
+msgid "The starter page template is unavailable."
+msgstr ""
+
+#: inc/starter-core.php:510
+msgid "A starter page has no sections."
+msgstr ""
+
+#: inc/starter-core.php:520
+msgid "A starter page could not be prepared."
+msgstr ""
+
+#: inc/starter-core.php:531
+msgid "The starter style could not be loaded."
+msgstr ""
+
+#: inc/starter-core.php:551
+#: inc/starter-core.php:582
+msgid "This setup was undone. Choose a starter again to create a new site."
+msgstr ""
+
+#: inc/starter-core.php:586
+msgid "That starter site does not exist."
+msgstr ""
+
+#: inc/starter-core.php:638
+msgid "Setup stopped before it finished. Please try again."
+msgstr ""
+
+#: inc/starter-core.php:653
+#: inc/starter-core.php:831
+#: inc/starter-core.php:839
+msgid "Some setup changes could not be restored."
+msgstr ""
+
+#: inc/starter-core.php:677
+msgid "Another starter is being built. Wait for it to finish before trying again."
+msgstr ""
+
+#: inc/starter-core.php:723
+msgid "The setup recovery copy could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:780
+msgid "There is no starter setup to undo."
+msgstr ""
+
+#: inc/starter-core.php:785
+#: inc/starter-core.php:800
+msgid "Pages or design settings have changed since setup. Undo is unavailable to protect your edits. Use page and style revisions to restore individual changes."
+msgstr ""
+
+#: inc/starter-core.php:821
+msgid "This setup is no longer the latest one. Refresh the starter screen."
+msgstr ""
+
+#: inc/starter-screen.php:34
+msgid "Explore starter sites and preview your design"
+msgstr ""
+
+#: inc/starter-screen.php:40
+msgid "You cannot change this site’s design."
+msgstr ""
+
+#: inc/starter-screen.php:60
+msgid "Choose a permitted logo."
+msgstr ""
+
+#: inc/starter-screen.php:68
+msgid "Confirm the design change before applying."
+msgstr ""
+
+#: inc/starter-screen.php:72
+msgid "Reload the starter and try again."
+msgstr ""
+
+#: inc/starter-screen.php:76
+msgid "Choose a starter to continue."
+msgstr ""
+
+#: inc/starter-screen.php:118
+msgid "Your previous design and homepage have been restored."
+msgstr ""
+
+#: inc/starter-screen.php:128
+msgid "Finish your website"
+msgstr ""
+
+#: inc/starter-screen.php:129
+msgid "Edit your copy and replace photos in each page. Review the navigation and test the main action before sharing."
+msgstr ""
+
+#: inc/starter-screen.php:135
+msgid "Edit design"
+msgstr ""
+
+#: inc/starter-screen.php:136
+msgid "View website"
+msgstr ""
+
+#: inc/starter-screen.php:147
+msgid "Undo restores your previous design and homepage. New pages and samples move to Trash or drafts."
+msgstr ""
+
+#: inc/starter-screen.php:148
+msgid "Undo last setup"
+msgstr ""
+
+#: inc/starter-screen.php:156
+msgid "Choose a starting point. Customize the text, photos and design in WordPress."
+msgstr ""
+
+#: inc/starter-screen.php:163
+msgid "Personalize and preview"
+msgstr ""
+
+#: inc/starter-screen.php:177
+msgid "All starter sites"
+msgstr ""
+
+#: inc/starter-screen.php:185
+msgid "Layout"
+msgstr ""
+
+#: inc/starter-screen.php:187
+msgid "Full website"
+msgstr ""
+
+#: inc/starter-screen.php:188
+msgid "One page"
+msgstr ""
+
+#: inc/starter-screen.php:191
+msgid "Site title"
+msgstr ""
+
+#: inc/starter-screen.php:193
+msgid "Choose logo"
+msgstr ""
+
+#: inc/starter-screen.php:194
+msgid "Headline"
+msgstr ""
+
+#: inc/starter-screen.php:195
+msgid "Introduction"
+msgstr ""
+
+#: inc/starter-screen.php:199
+msgid "Details"
+msgstr ""
+
+#: inc/starter-screen.php:202
+msgid "Design and main action"
+msgstr ""
+
+#: inc/starter-screen.php:203
+msgid "Palette"
+msgstr ""
+
+#: inc/starter-screen.php:203
+msgid "Typography"
+msgstr ""
+
+#: inc/starter-screen.php:210
+msgid "Button label"
+msgstr ""
+
+#: inc/starter-screen.php:211
+msgid "External action URL (optional)"
+msgstr ""
+
+#: inc/starter-screen.php:214
+msgid "Preview page"
+msgstr ""
+
+#: inc/starter-screen.php:220
+msgid "Refresh preview"
+msgstr ""
+
+#: inc/starter-screen.php:221
+msgid "Publish new pages and apply the site title, logo, front page, navigation, header, footer and global styles. Existing pages stay available. Only the latest setup can be undone."
+msgstr ""
+
+#: inc/starter-screen.php:222
+msgid "Apply starter"
+msgstr ""
+
+#: inc/starter-screen.php:224
+msgid "Starter preview"
+msgstr ""
+
+#: inc/starter-setup.php:19
+msgid "Preview only. Links and forms are disabled. Nothing has been saved."
+msgstr ""
+
+#: inc/starter-setup.php:53
+msgid "This starter has no supporting sections."
+msgstr ""
+
+#: inc/starter-setup.php:61
+msgid "Enter a complete web address or leave the action URL empty."
+msgstr ""
+
+#: inc/starter-setup.php:106
+msgid "Choose an image you can edit in the Media Library."
+msgstr ""
+
+#: inc/starter-setup.php:180
+msgid "Header"
+msgstr ""
+
+#: inc/starter-setup.php:180
+msgid "Footer"
+msgstr ""
+
+#: inc/starter-setup.php:195
+msgid "Could not save your starter settings."
 msgstr ""
 
 #. translators: 1: the update host, 2: the list of values sent, 3: filter name.
